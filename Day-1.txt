@@ -1,0 +1,39 @@
+Creating branches
+
+Merging code
+
+Reverting to earlier versions
+
+
+
+GitHub
+
+What it is: A hosting platform for Git repositories
+
+Purpose: Collaboration and sharing
+
+Runs: On the web (cloud)
+
+Owned by: Microsoft
+
+Used for:
+
+Storing Git repositories online
+
+Team collaboration
+
+Pull requests & code reviews
+
+Issues, CI/CD, project management
+
+
+
+commands:
+git init
+git add .
+git commit -m "first commit"
+git config --global user.email "gaganreddygade@gmail.com"
+git config --global user.name "GaganReddy19"
+git remote add origin https://github.com/GaganReddy19/3-2-tranning.git
+git branch
+git branch -M master
